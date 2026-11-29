@@ -2,3 +2,4 @@ build/
 .gradle/
 .env
 .data/
+.claude/settings.local.json
