@@ -10,6 +10,10 @@ Architecture: [Spring Boot plan](https://github.com/cnewbywa/platform-plans/blob
 
 See the [project overview](https://github.com/cnewbywa/.github) and the [plans](https://github.com/cnewbywa/platform-plans/blob/main/docs/plans/README.md).
 
+## Status
+
+No code yet: work starts in phase 9, after the Micronaut release.
+
 ## Licence
 
 [Apache License 2.0](LICENSE)
