@@ -1,8 +1,6 @@
-# spring-platform
+@AGENTS.md
 
-Plans: https://github.com/cnewbywa/platform-plans (read-only mirror).
+## Claude Code
 
-## Skills and rules
-
-- Skill stack: core, java, review (from `ai-skills`).
-- Non-negotiable: Java, with Gradle Kotlin DSL for builds only; database per service; app-mcp never touches a database; reporting-mcp is read-only; tests required; no preview features; every service passes the native build.
+- Skill stack: core, java, review (from `ai-skills`), enabled in `.claude/settings.json`.
+- `task review` reviews the current branch with the reviewer agents (needs Claude Code).
